@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Signal Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-card">
+        <h1>SIGNAL <span class="highlight">PRO</span></h1>
+        
+        <div class="traffic-unit">
+            <div class="bulb" id="red-light"></div>
+            <div class="bulb" id="yellow-light"></div>
+            <div class="bulb" id="green-light"></div>
+        </div>
+
+        <div class="input-container">
+            <input type="text" id="userInput" placeholder="Type: red, yellow, or green">
+            <button id="actionBtn">ACTIVATE</button>
+        </div>
+        <p id="msg"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

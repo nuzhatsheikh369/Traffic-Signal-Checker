@@ -1,0 +1,64 @@
+body {
+    background: #0f0c29;
+    background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    text-align: center;
+    width: 300px;
+}
+
+.highlight { color: #00d2ff; text-shadow: 0 0 10px #00d2ff; }
+
+.traffic-unit {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.bulb {
+    width: 60px;
+    height: 60px;
+    background: #333;
+    border-radius: 50%;
+    margin: 10px auto;
+    transition: 0.5s;
+}
+
+/* On States */
+.active-red { background: #ff4757; box-shadow: 0 0 40px #ff4757; }
+.active-yellow { background: #eccc68; box-shadow: 0 0 40px #eccc68; }
+.active-green { background: #2ed573; box-shadow: 0 0 40px #2ed573; }
+
+input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background: #00d2ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
